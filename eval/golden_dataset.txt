@@ -1,0 +1,8 @@
+# Golden dataset for RAG evaluation
+# Format: question|expected_answer
+
+What types of accounts are available?|Savings accounts, checking accounts, and fixed deposits are available.
+How can I contact customer support?|You can contact customer support via phone, email, or live chat.
+What are the fees for international transfers?|International transfers may incur additional fees as specified in the fees document.
+How does the bank ensure security?|The bank uses multi-factor authentication and encryption to ensure security.
+How can I make a payment transfer?|You can make a payment transfer using online banking, mobile app, or at a branch.

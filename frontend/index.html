@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking RAG Agent - Customer Support</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-content">
+                <h1>🏦 Banking Assistant</h1>
+                <p>AI-powered customer support powered by OpenAI</p>
+            </div>
+            <div class="controls">
+                <button id="rag-toggle" class="btn-toggle active" title="Toggle RAG (Retrieval-Augmented Generation)">
+                    RAG: ON
+                </button>
+                <button id="new-chat-btn" class="btn-primary">New Chat</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-panel">
+                <div id="messages" class="messages-container">
+                    <div class="message welcome-message">
+                        <div class="message-content">
+                            <strong>Welcome to Banking Assistant</strong>
+                            <p>I can help you with:</p>
+                            <ul>
+                                <li>Account information and balances</li>
+                                <li>Transfer and payment options</li>
+                                <li>Security and fraud protection</li>
+                                <li>Account types and features</li>
+                                <li>Fees and charges</li>
+                                <li>Customer support</li>
+                            </ul>
+                            <p>Ask me anything about our banking services!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="message-input" 
+                            placeholder="Ask me about your account, transfers, security..."
+                            autocomplete="off"
+                        >
+                        <button id="send-btn" class="btn-send" title="Send message (or press Enter)">
+                            ➤ Send
+                        </button>
+                    </div>
+                    <div class="status" id="status-bar"></div>
+                </div>
+            </div>
+
+            <div class="info-panel">
+                <div class="info-section">
+                    <h3>📚 Documents Loaded</h3>
+                    <div id="documents-list" class="documents-list">
+                        <p class="loading">Loading documents...</p>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>🔍 Last Intent</h3>
+                    <div id="intent-display" class="intent-display">
+                        <span>None yet</span>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>📌 Sources Used</h3>
+                    <div id="sources-display" class="sources-list">
+                        <p class="empty-state">Sources will appear here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DeepEval RAG Evaluation</title>
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; }
+        iframe { width: 100%; height: 80vh; border: 1px solid #ccc; }
+        button { margin-bottom: 1em; }
+    </style>
+</head>
+<body>
+    <h1>DeepEval RAG Evaluation</h1>
+    <button onclick="runEval()">Run Evaluation</button>
+    <iframe id="reportFrame" src="../eval/eval_report.html"></iframe>
+    <script>
+        function runEval() {
+            fetch('/run-eval', { method: 'POST' })
+                .then(() => setTimeout(() => {
+                    document.getElementById('reportFrame').src = '../eval/eval_report.html?' + Date.now();
+                }, 2000));
+        }
+    </script>
+</body>
+</html>
